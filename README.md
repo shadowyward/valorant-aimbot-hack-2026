@@ -45,3 +45,4 @@ Yes — configurable smoothness for legit-looking aim.
 ## License
 
 MIT
+ 
